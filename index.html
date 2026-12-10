@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>ClipMaster AI — Long videos to Shorts</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">✂</span><span>CLIPMASTER <b>AI</b></span></div>
+  <span class="tag">AI VIDEO CLIPPING</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow"><i></i> YOUR SHORTS STUDIO</div>
+    <h1>Long videos.<br><em>Short-form</em> impact.</h1>
+    <p>Turn a long video into engaging vertical clips with animated subtitles.</p>
+  </section>
+
+  <section class="panel">
+    <div class="panel-title"><span class="step">01</span><div><h2>Add your video</h2><p>Paste a YouTube link or upload a video file.</p></div></div>
+    <label for="youtube">YOUTUBE VIDEO URL</label>
+    <div class="url-wrap"><span>▶</span><input id="youtube" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="url"></div>
+    <div class="or"><span>OR UPLOAD A VIDEO</span></div>
+    <label class="upload" for="video"><span class="upload-icon">↑</span><b id="file-label">Choose video from your device</b><small>MP4, MOV, MKV or WEBM · max 2 GB</small><input id="video" type="file" accept="video/*"></label>
+  </section>
+
+  <section class="panel">
+    <div class="panel-title"><span class="step">02</span><div><h2>Clip settings</h2><p>Choose how your Shorts are created.</p></div></div>
+    <div class="settings">
+      <div><label for="language">SUBTITLE LANGUAGE</label><select id="language"><option value="auto">Auto detect</option><option value="en">English</option><option value="hi">Hindi</option></select></div>
+      <div><label for="count">NUMBER OF CLIPS</label><select id="count"><option>10</option><option>5</option><option>3</option><option>1</option></select></div>
+      <div><label for="length">CLIP LENGTH</label><select id="length"><option value="30">About 30 seconds</option><option value="20">About 20 seconds</option><option value="45">About 45 seconds</option><option value="60">About 60 seconds</option></select></div>
+    </div>
+    <div class="caption-preview"><div class="phone"><div class="preview-top">PREVIEW STYLE</div><div class="preview-copy">THIS IS YOUR <strong>BIG MOMENT</strong></div><div class="preview-sub">Animated word-by-word captions</div></div><div><b>Bold animated captions</b><p>White text with red/yellow emphasis, burned into each vertical clip.</p></div></div>
+    <button id="create" class="primary"><span>✂</span> Create my clips <b>→</b></button>
+    <p class="fineprint">Only process videos you own or have permission to use. YouTube downloading may be restricted by its terms and the creator's rights.</p>
+  </section>
+
+  <section id="status" class="status hidden" aria-live="polite"><div class="spinner"></div><div><b id="status-title">Preparing your clips…</b><p id="status-text">Long videos can take a few minutes.</p></div></section>
+  <section id="results" class="panel hidden"><div class="panel-title"><span class="step">✓</span><div><h2>Your clips</h2><p id="result-message"></p></div></div><div id="clip-list" class="clip-list"></div></section>
+  <div class="notice"><b>Free project preview</b><p>Processing requires a server with FFmpeg and Whisper installed. Free hosting providers may sleep, limit processing time, or run out of memory on long videos.</p></div>
+</main>
+<footer>CLIPMASTER AI <span>MAKE EVERY SECOND COUNT.</span></footer>
+<script src="/static/app.js"></script>
+</body></html>
